@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="ConsoleApp1/ConsoleApp1.csproj" />
+  <Project Path="Day2EF/Day2EF.csproj" Id="d95e37d0-392f-4dfb-8018-8593de2dac8e" />
+  <Project Path="Day3EF/Day3EF.csproj" Id="1e2b546d-81d3-4680-9145-bc3643db65b0" />
+  <Project Path="SelfRelation/SelfRelation.csproj" Id="88b9adf5-8783-4a0e-aac4-eb985e35f82c" />
+</Solution>
